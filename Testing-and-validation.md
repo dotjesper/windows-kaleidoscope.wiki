@@ -46,7 +46,7 @@ Platform scripts often expose more configuration options. The device preparation
 
 ```powershell
 # Test with all features enabled (default)
-.\device-preparation.ps1 -Features 15
+.\device-preparation.ps1 -Features 31
 
 # Test with only rename and OOBE enabled
 .\device-preparation.ps1 -Features 3
